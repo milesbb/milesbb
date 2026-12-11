@@ -6,7 +6,7 @@
 
 <p align="center">Software Engineer</p>
 
-I make engineering teams ship faster. Software Engineer at [Sitemate](https://sitemate.com/) in Melbourne, building the platform and workflows behind a fleet of managed AI agents. Before that, three years in renewable energy fintech at [Aurora Energy Research](https://auroraer.com/). This is my personal account, my work lives elsewhere.
+Software Engineer at [Sitemate](https://sitemate.com/) in Melbourne, building the platform and workflows behind a fleet of managed AI agents. Before that, three years in renewable energy fintech at [Aurora Energy Research](https://auroraer.com/). This is my personal account, my work lives elsewhere.
 
 - ⚙️ Day to day: **TypeScript**, **Python**, **Node.js** and **AWS** (S3, Lambda, ECS, RDS, CloudFormation), with **MySQL**, **PostgreSQL** and **ClickHouse** underneath.
 - 🤖 Currently deep in **managed AI agents**, **Claude Code**, **MCP** and agent **infrastructure-as-code**. Still a sucker for a good pipeline!
